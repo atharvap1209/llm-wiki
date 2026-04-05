@@ -1,0 +1,4 @@
+# Drop your raw sources here.
+# Supported: markdown files, PDFs (requires Poppler for text extraction), plain text.
+# The LLM reads from this directory but never modifies files here.
+# This directory is intentionally not committed to git — your sources are private.

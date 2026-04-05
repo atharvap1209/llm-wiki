@@ -1,0 +1,14 @@
+# Keep your raw sources private
+resources/*.pdf
+resources/*.md
+resources/*.txt
+resources/*.epub
+!resources/.gitkeep
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
